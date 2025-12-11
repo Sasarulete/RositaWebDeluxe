@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosita Web Deluxe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌸 Rosita Web Deluxe 🌸</h1>
+        <p class="subtitle">Presiona un botón para liberar magia, caos y homosexualidad ✨🌈</p>
+
+        <div class="buttons">
+            <button onclick="openPopup('✨ Felicidades, homosexualizaste a Isaac ✨')">
+                🌈 Homosexualizar a Isaac
+            </button>
+
+            <button onclick="openPopup('💖 Homosexualizaste a Pepardo 💖')">
+                💕 Homosexualizar a Pepardo
+            </button>
+
+            <button onclick="openPopup('🔥 Coitaste a Paul y Shantal 🔥')">
+                😳 Coitar a Paul y Shantal
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>✨ Zona Mágica ✨</h2>
+            <p>Aquí celebramos la rosura, la elegancia y el caos fabuloso.  
+            Toca un botón y deja que la magia haga su trabajo 🌈💫</p>
+        </div>
+    </div>
+
+<!-- Popup bonito -->
+<div id="popup" class="popup-hidden">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">×</span>
+        <p id="popup-message"></p>
+    </div>
+</div>
+
+    <script>
+        function openPopup(message) {
+            document.getElementById("popup-message").textContent = message;
+            document.getElementById("popup").classList.remove("popup-hidden");
+        }
+
+        function closePopup() {
+            document.getElementById("popup").classList.add("popup-hidden");
+        }
+    </script>
+
+</body>
+</html>
